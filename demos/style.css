@@ -1,0 +1,40 @@
+*{box-sizing:border-box}
+body{background:#0a1929;color:#eef6ff;font:16px/1.55 system-ui,sans-serif;margin:auto;width:min(1100px,92%);padding:24px 0}
+nav,footer,.row,form,.tools{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+nav,.row{justify-content:space-between}
+nav,footer{padding:12px 0 22px;border-bottom:1px solid #324759}
+footer{border:0;color:#aabdcf;font-size:14px;margin-top:20px}
+a,small{color:#7cebd1;text-underline-offset:4px}
+small{font:600 12px/1.5 monospace;letter-spacing:1px;text-transform:uppercase}
+h1,h2,h3,p{margin:0 0 12px}
+h1{font-size:clamp(32px,5vw,56px);letter-spacing:-.045em;line-height:1.12}
+header{padding:36px 0 24px}
+header small{display:block;margin-bottom:12px}
+p{color:#bed0e2;max-width:65ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.grid a,article{display:block;background:#112941;border:1px solid #32506a;border-radius:18px;padding:clamp(18px,3vw,32px);color:inherit;text-decoration:none;overflow-wrap:anywhere}
+.grid a:hover{border-color:#7cebd1;background:#16354e}
+.grid a:nth-child(3n+2) small{color:#ffc990}
+.grid a:nth-child(3n) small{color:#c7baff}
+.grid h2{font-size:23px;margin:18px 0 6px}
+article{max-width:850px;margin:auto}
+button,input,select,textarea{border:1px solid #56718b;color:inherit;background:#091f34;padding:11px 14px;font:inherit;border-radius:9px;max-width:100%;min-width:0}
+button{background:#76e6cd;color:#0b2934;font-weight:650;cursor:pointer}
+button:hover{filter:brightness(1.12)}
+button:disabled{background:#344c63;color:#c3cfd9;cursor:default}
+button.secondary{background:#203e59;color:white}
+textarea{width:100%;min-height:130px}
+form,.tools{margin:16px 0}
+form>*{flex:1 1 130px}
+label{display:grid;gap:6px}
+.row,pre,.panel{background:#0a2035;border-radius:10px;padding:14px;margin:12px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+strong,output{color:#85f3d8}
+meter{width:100%;height:20px;accent-color:#76e6cd}
+.seats{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:18px 0}
+.seats button{padding:10px 0}
+.seats button[aria-pressed=true]{background:#ffcc8f}
+.bricks{display:grid;gap:3px;background:#081828;aspect-ratio:3/2;max-width:400px;margin:16px auto}
+.bricks i{background:#69d6be;border-radius:3px;box-shadow:inset 0 -6px #40978c}
+:focus-visible{outline:3px solid #ffd199;outline-offset:3px}
+@media(max-width:540px){header{padding:22px 0 12px}.row>*{max-width:100%}button{font-size:14px}form>*{flex-basis:100%}}
